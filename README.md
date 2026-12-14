@@ -4,10 +4,6 @@ Aplicativo desktop feito em Python, PySide6/Qt e SQLite para administrar um
 pequeno acervo. A interface e o acesso ao banco ficam separados: `app.py`
 apresenta os dados e recebe as ações; `banco.py` executa as operações SQLite.
 
-## Equipe
-
-- Integrantes: preencher com os nomes da equipe.
-
 ## Funcionalidades
 
 - Cadastrar livros; o banco gera o ID automaticamente.
